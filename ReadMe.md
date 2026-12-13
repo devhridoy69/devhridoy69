@@ -12,7 +12,7 @@
 <br/>
 
 <a href="https://github.com/devhridoy69"><img src="https://img.shields.io/badge/GitHub-devhridoy69-111111?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub" /></a>
-<a href="https://discord.gg/devhrid69xd"><img src="https://img.shields.io/badge/Discord-Let%27s_Talk-1A1A1A?style=for-the-badge&logo=discord&logoColor=D4AF37" alt="Discord" /></a>
+<a href="https://wa.me/8801780960370?text=Hello%20Hridoy%2C%20I%20found%20you%20on%20GitHub."><img src="https://img.shields.io/badge/WhatsApp-Chat_with_Me-075E54?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <img src="https://img.shields.io/badge/Ayan_Technology-2A2110?style=for-the-badge&logo=building&logoColor=F5D67B" alt="Ayan Technology" />
 <img src="https://img.shields.io/badge/Gazipur-Bangladesh-2A2110?style=for-the-badge&logo=googlemaps&logoColor=F5D67B" alt="Gazipur, Bangladesh" />
 
@@ -97,7 +97,8 @@ Human resource management solution for organizations that want order without com
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=devhridoy69&bg_color=0A0A0A&color=D4AF37&line=B8935F&point=F5D67B&area=true&area_color=3A2E14&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=devhridoy69&theme=github_dark&utcOffset=6" alt="Productive time" />
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=devhridoy69&theme=github_dark" alt="Repositories per language" />
 
 <br/>
 
@@ -106,7 +107,7 @@ Human resource management solution for organizations that want order without com
 
 <br/>
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=devhridoy69&hide_border=true&background=0A0A0A&stroke=3A2E14&ring=D4AF37&fire=F5D67B&currStreakLabel=D4AF37&sideLabels=E7E5E4&dates=A8A29E" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=devhridoy69&hide_border=true&background=0A0A0A&stroke=3A2E14&ring=D4AF37&fire=F5D67B&currStreakLabel=D4AF37&currStreakNum=F5EFE0&sideNums=F5EFE0&sideLabels=E7E5E4&dates=A8A29E" alt="GitHub streak" />
 
 </div>
 
@@ -116,7 +117,7 @@ Human resource management solution for organizations that want order without com
 
 ### `~/links`
 
-[GitHub](https://github.com/devhridoy69) · [Discord](https://discord.gg/devhrid69xd)
+[GitHub](https://github.com/devhridoy69) · [WhatsApp](https://wa.me/8801780960370?text=Hello%20Hridoy%2C%20I%20found%20you%20on%20GitHub.)
 
 Open to collaboration on practical software, business systems, and IT infrastructure projects.
 
