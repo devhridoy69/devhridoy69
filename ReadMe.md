@@ -102,8 +102,8 @@ Human resource management solution for organizations that want order without com
 
 <br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=devhridoy69&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&icon_color=F5D67B&text_color=E7E5E4&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devhridoy69&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&text_color=E7E5E4&count_private=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=devhridoy69&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&icon_color=F5D67B&text_color=E7E5E4" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devhridoy69&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&text_color=E7E5E4" alt="Top languages" />
 
 <br/>
 
